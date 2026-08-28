@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+env/
+.env
+
+# IDE
+.idea/
+
+# 敏感信息
+config.ini
+*.key
+*.pem
+
+# 系统文件
+.DS_Store
+Thumbs.db
